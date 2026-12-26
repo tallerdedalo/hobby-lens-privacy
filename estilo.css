@@ -1,0 +1,37 @@
+/* Colores y letras de la app Hobby Lens. Todo va en este repo: la página no carga nada de otros sitios. */
+@font-face { font-family: Fraunces; src: url(fraunces.woff2) format("woff2"); font-weight: 600; font-display: swap; }
+@font-face { font-family: Figtree; src: url(figtree.woff2) format("woff2"); font-weight: 300 900; font-display: swap; }
+:root {
+  color-scheme: light dark;
+  --fondo: #faf7f2; --caja: #fff; --texto: #22262b; --suave: #5d636b; --linea: #e2dcd2; --acento: #80560f; --marca: #e0a43a;
+}
+@media (prefers-color-scheme: dark) {
+  :root { --fondo: #0b0d10; --caja: #15181c; --texto: #f2ede6; --suave: #9ea2a8; --linea: #2c3036; --acento: #e0a43a; }
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0 auto; max-width: 44rem; padding: 1.25rem 1.25rem 4rem;
+  background: var(--fondo); color: var(--texto);
+  font: 1.0625rem/1.6 Figtree, system-ui, sans-serif; overflow-wrap: break-word;
+}
+header { display: flex; align-items: center; gap: .75rem; padding-bottom: 1rem; border-bottom: 1px solid var(--linea); }
+header img { width: 2.75rem; height: 2.75rem; border-radius: .7rem; }
+header span { font: 600 1.2rem/1.2 Fraunces, Georgia, serif; }
+header a { margin-left: auto; padding: .7rem 0; }
+h1, h2 { font-family: Fraunces, Georgia, serif; font-weight: 600; line-height: 1.2; text-wrap: balance; }
+h1 { font-size: clamp(1.8rem, 6vw, 2.4rem); margin: 2rem 0 .75rem; }
+h2 { font-size: 1.35rem; margin: 2.5rem 0 .6rem; }
+a { color: var(--acento); text-underline-offset: .2em; }
+a:focus-visible { outline: 2px solid var(--acento); outline-offset: 3px; border-radius: 2px; }
+.datos { color: var(--suave); }
+.resumen { margin: 2rem 0; padding: 1.1rem 1.25rem; background: var(--caja); border: 1px solid var(--linea); border-radius: .9rem; }
+.resumen h2 { margin-top: 0; }
+.resumen p { margin-bottom: 0; }
+ul { padding-left: 1.25rem; }
+li { margin: .5rem 0; }
+li::marker { color: var(--marca); }
+code { font-size: .9em; }
+table { width: 100%; border-collapse: collapse; }
+th, td { text-align: left; vertical-align: top; border-bottom: 1px solid var(--linea); padding: .7rem .75rem .7rem 0; }
+th { color: var(--suave); font-weight: 600; }
